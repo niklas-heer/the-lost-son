@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fcf9eb">
+  <title>The Lost Son · Global Game Jam 2018</title>
+  <meta name="description" content="A father and son step into a teleporter. Only one arrives. Play the original six-room puzzle game from Global Game Jam 2018 in Ansbach.">
+  <link rel="canonical" href="https://son-game.nheer.io/">
+  <meta property="og:url" content="https://son-game.nheer.io/">
+  <meta property="og:title" content="The Lost Son">
+  <meta property="og:description" content="Find your son and get to work. A six-room puzzle game from Global Game Jam 2018 in Ansbach.">
+  <meta property="og:image" content="https://son-game.nheer.io/assets/images/background_menu.png">
+  <link rel="icon" type="image/png" href="/assets/images/son.png">
+  <link rel="stylesheet" href="/pangolin.css">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#demo"><img width="34" height="34" src="/assets/images/player.png" alt="">The Lost Son</a>
+    <nav aria-label="Game">
+      <a href="#story" data-event="story">Story</a>
+      <a href="#credits" data-event="credits">Credits</a>
+      <a href="https://github.com/niklas-heer/the-lost-son" data-event="github">GitHub ↗</a>
+    </nav>
+  </header>
+  <main>
+    <section id="demo" aria-label="Play The Lost Son">
+      <div class="guide">
+        <p class="stamp">Global Game Jam <span>2018</span> · Ansbach</p>
+        <h1>Find your son.<br><em>Get to work.</em></h1>
+        <p class="lead">Your son was right beside you when you stepped into the teleporter. Now you’re alone in a room with four exits.</p>
+        <div class="trail" aria-hidden="true">
+          <img width="42" height="42" src="/assets/images/player.png" alt="">
+          <svg width="176" height="54" viewBox="0 0 176 54" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="3">
+            <path d="M5 32Q39 0 64 30C93 65 124 6 91 5S81 70 164 21" stroke-dasharray="6 7"/>
+            <path d="m148 17 20 1-7 19"/>
+          </svg>
+          <img width="47" height="47" src="/assets/images/portal.png" alt="">
+          <span>?</span>
+        </div>
+        <div class="keys">
+          <p><kbd>←</kbd><kbd>↑</kbd><kbd>↓</kbd><kbd>→</kbd> Move the footprints</p>
+          <p><kbd>Space</kbd> Start, skip the intro or drop an item</p>
+        </div>
+        <details><summary>Need a hint?</summary>
+          <p>Walk into a blue circle to change rooms. If the way back looks different, try another exit. You can only carry one item at a time.</p>
+        </details>
+      </div>
+      <div id="console">
+        <div class="screen">
+          <iframe id="game" title="The Lost Son. Press Space to start, then move with the arrow keys." src="/play" width="640" height="640"></iframe>
+          <div id="failed" hidden><p>The game didn’t load.</p><button id="retry">Try again</button></div>
+        </div>
+        <div class="toolbar">
+          <span id="status" role="status">Loading…</span>
+          <button id="audio" aria-pressed="false" disabled>Sound off</button>
+          <button id="expand" aria-pressed="false">⛶ Fullscreen</button>
+        </div>
+        <div class="pad" aria-label="Touch controls" role="group">
+          <button data-key="38" aria-label="Move up">↑</button>
+          <button data-key="37" aria-label="Move left">←</button>
+          <button data-key="40" aria-label="Move down">↓</button>
+          <button data-key="39" aria-label="Move right">→</button>
+          <button data-key="32">Space</button>
+        </div>
+        <noscript>Turn on JavaScript to play the original game.</noscript>
+      </div>
+    </section>
+    <section id="story">
+      <div>
+        <p class="label">The story</p>
+        <h2>Bring your son to work day</h2>
+      </div>
+      <div>
+        <p>Even the shortest trip begins in a teleporter. A father and son set out for the office together. Somewhere along the way, the boy disappears.</p>
+        <p>You play the father. Follow the portals through six rooms to find your son and take him to the office.</p>
+        <p>Five of us made The Lost Son at <a href="https://globalgamejam.org/" data-event="jam">Global Game Jam ↗</a> in Ansbach in 2018. This is the game we made that weekend.</p>
+      </div>
+    </section>
+    <section id="credits">
+      <div>
+        <p class="label">Credits</p>
+        <h2>The jam team</h2>
+        <dl>
+          <dt>Code</dt><dd>Hannes and Vincent</dd>
+          <dt>Artwork</dt><dd>Tiffany</dd>
+          <dt>Code and artwork</dt><dd>Jochen and Niklas</dd>
+        </dl>
+      </div>
+      <div>
+        <h3>Music</h3>
+        <p>“Adventure Meme” by <a href="https://incompetech.com/">Kevin MacLeod ↗</a><br>
+           “Come and Find Me” by <a href="https://ericskiff.com/music/">Eric Skiff ↗</a></p>
+        <h3>Tools</h3>
+        <p><a href="https://phaser.io/">Phaser ↗</a> and <a href="https://github.com/lean/phaser-es6-webpack">Phaser ES6 Webpack ↗</a></p>
+        <a href="https://github.com/niklas-heer/the-lost-son" data-event="github">See the source on GitHub ↗</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a href="https://nheer.io/?v=1">← More projects</a>
+    <p>We count page views, starts, fullscreen use and link clicks as daily totals. No names, cookies or moves.</p>
+  </footer>
+</body>
+</html>

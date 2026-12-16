@@ -3,6 +3,10 @@
 
 # The lost son
 
+[Play The Lost Son](https://son-game.nheer.io/#demo) in your browser. Click Start and move with the arrow keys or touch controls. Space skips the intro or drops the item you carry.
+
+See [the website guide](website/README.md) to check the original release and publish the site.
+
 This game was developed at the [Global Game Jam 2018 @ Ansbach](https://globalgamejam.org/2018/jam-sites/ggj-ansbach).
 
 Team: 
